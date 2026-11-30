@@ -26,7 +26,7 @@ Local database is provided by `docker compose up -d postgres`.
 | column | type | constraints |
 |---|---|---|
 | id | BIGSERIAL | PK |
-| email | CITEXT | UNIQUE NOT NULL |
+| email | TEXT(320) | UNIQUE NOT NULL (stored lower-cased by the app) |
 | password_hash | TEXT | NOT NULL |
 | full_name | TEXT | NOT NULL |
 | role_id | SMALLINT | FK `roles.id` NOT NULL |
@@ -133,6 +133,9 @@ UNIQUE(`assignment_id`,`student_id`) unless `allow_retake`.
   a plain `psql -f database/schema.sql` bootstrap.
 - Workflow: `alembic revision --autogenerate -m "..."` → review diff → `alembic upgrade head`.
 - **Never** edit an applied migration; create a new one.
+- The test suite runs against an in-memory SQLite database (see
+  `backend/tests/conftest.py`) so it needs no Docker; production and the
+  migrations target PostgreSQL.
 
 ## 5. Data integrity rules
 

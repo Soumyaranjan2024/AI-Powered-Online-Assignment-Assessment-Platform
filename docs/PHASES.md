@@ -28,12 +28,12 @@ Legend: `[ ]` todo · `[x]` done · `(owner)`
 
 ## PHASE 2 — Database & authentication (Member 1 + 3)
 
-- [ ] `roles`, `users`, `teacher_profiles`, `student_profiles` models + migrations
-- [ ] Password hashing (bcrypt), JWT access + refresh
-- [ ] `/auth/register|login|refresh|me|logout`
-- [ ] RBAC dependency (role guard)
-- [ ] Seed script (roles + optional demo users)
-- [ ] Tests: auth flows, RBAC denials
+- [x] `roles`, `users`, `teacher_profiles`, `student_profiles` models + migrations
+- [x] Password hashing (bcrypt), JWT access + refresh
+- [x] `/auth/register|login|refresh|me|logout`
+- [x] RBAC dependency (role guard)
+- [x] Seed script (roles + optional demo users)
+- [x] Tests: auth flows, RBAC denials
 
 ## PHASE 3 — Teacher & student dashboards (Member 2)
 
