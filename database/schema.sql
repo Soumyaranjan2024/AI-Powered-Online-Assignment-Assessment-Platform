@@ -1,0 +1,14 @@
+-- =============================================================================
+-- AI-Powered Online Assignment & Assessment Platform - canonical schema
+-- PostgreSQL 16
+-- =============================================================================
+--
+-- STATUS: Phase 1 placeholder. No DDL is authored yet.
+--
+-- The authoritative schema is produced by Alembic migrations in
+-- `backend/alembic/` during Phase 2 and mirrored here for onboarding and for a
+-- plain bootstrap via:  psql -f database/schema.sql
+--
+-- Table specifications, relationships, constraints and indexing strategy are
+-- documented in ../docs/DATABASE.md.
+-- =============================================================================
