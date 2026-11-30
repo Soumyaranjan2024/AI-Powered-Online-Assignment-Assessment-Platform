@@ -1,0 +1,18 @@
+# Normalize all text files to LF in the repository so the four members on
+# Windows/macOS/Linux produce identical diffs. Working-tree checkout stays
+# native per-OS.
+* text=auto eol=lf
+
+# Explicit binary files (never touch line endings)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+
+# PowerShell scripts must keep CRLF to run correctly on Windows
+*.ps1 text eol=crlf
