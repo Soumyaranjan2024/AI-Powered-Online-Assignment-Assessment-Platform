@@ -23,7 +23,8 @@ Legend: `[ ]` todo · `[x]` done · `(owner)`
 - [x] Scaffold frontend (React + Vite + TS) with health check UI (Member 2)
 - [x] Scaffold `ai-service/`, `execution-worker/`, `database/`, `tests/`
 - [x] Verify backend and frontend start successfully
-- [ ] Create `develop` + feature branches (pending first commit on `main`; awaiting approval)
+- [x] Create `develop` + feature branches (Member 1)
+- [x] CI pipeline: backend `pytest` + frontend build on PRs (Member 1)
 
 ## PHASE 2 — Database & authentication (Member 1 + 3)
 
